@@ -1,6 +1,4 @@
 // Todo el contenido vive acá: agregar un proyecto o una foto = agregar un objeto.
-// Los datos de ejemplo se reemplazan por los reales antes de publicar.
-//
 // Las imágenes referencian archivos de `public/images/` (Vite los copia tal cual al build).
 // `src: ''` = sin imagen: se muestra el placeholder. Ver la sección "Imágenes" del README.
 export type ImageRef = { src: string; alt: string }
@@ -18,7 +16,7 @@ export type SiteConfig = {
 
 export const site: SiteConfig = {
   title: 'Jerónimo Aita · Portafolio',
-  description: 'Portafolio de Jerónimo Aita: ingeniería en sistemas, metodología, proyectos y fotografía.',
+  description: 'Portafolio de Jerónimo Aita: ingeniería en sistemas, metodología, proyectos.',
   logo: '/images/icons/bush_logo.png',
   name: 'Jerónimo Aita',
   favicon: '/images/icons/bush_favicon_32.png'
@@ -26,10 +24,10 @@ export const site: SiteConfig = {
 
 export const profile = {
   name: 'Jerónimo Aita',
-  tagline: 'Analista Funcional | Desarrollador de software | Estudiante de Ingeniería',
+  tagline: 'Analista desarrollador universitario | Ingeniería en Sistemas de Información (4to año)',
   lead: [
     'Me gusta entender un proceso a fondo antes de proponer cómo mejorarlo, y dejar la solución escrita antes de escribir el código. Vengo del mundo industrial y del software de salud, y estudio Ingeniería en Sistemas en la UTN.',
-    'Cuando no estoy frente a la pantalla, estoy paseando con mi cámara capturando paisajes, aves, y lo que encuentre interesante. Si tenés un proyecto en mente, ¡Escribime!',
+    'Cuando no estoy frente a la pantalla, estoy paseando con mi cámara capturando paisajes. Si tenés un proyecto en mente, ¡Escribime!',
   ],
   caption: '',
   photo: { src: '/images/sobre-mi/IMG_20260705_154702464.jpg', alt: 'Retrato de Jerónimo Aita' } as ImageRef,
