@@ -4,7 +4,11 @@
 
 Sitio web personal construído con React + Vite, publicado en GitHub Pages con GitHub Actions.
 
-## Uso
+Ver en [jeroaita.github.io.](https://jeroaita.github.io)
+
+---
+
+## Desarrollo
 
 ~~~
 npm install
@@ -27,9 +31,8 @@ Las imágenes se alocan en `public/images/`. Vite los copia al build, así que e
 
 En el directorio `mockup/` se encuentra la referencia de diseño original del sitio. En un principio, se tomaron de allí los valores exactos de color, tipografía, espaciado y disposición de los elementos.
 
-Hoy en día, archivado.
+Hoy en día se encuentra archivado.
 
 ## Despliegue
 
 Cada push a `main` ejecuta `.github/workflows/deploy.yml` y publica `dist/` a GitHub Pages.
-
