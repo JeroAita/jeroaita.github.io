@@ -1,6 +1,6 @@
 # Portafolio
 
-![](public/images/portafolio/portafolio.jpg)
+![](public/images/portafolio/portafolio.webp)
 
 Sitio web personal construído con React + Vite, publicado en GitHub Pages con GitHub Actions.
 
