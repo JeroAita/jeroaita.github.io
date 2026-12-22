@@ -30,7 +30,7 @@ export const profile = {
     'Cuando no estoy frente a la pantalla, estoy paseando con mi cámara capturando paisajes. Si tenés un proyecto en mente, ¡Escribime!',
   ],
   caption: '',
-  photo: { src: '/images/sobre-mi/IMG_20260705_154702464.jpg', alt: 'Retrato de Jerónimo Aita' } as ImageRef,
+  photo: { src: '/images/sobre-mi/jero.webp', alt: 'Retrato de Jerónimo Aita' } as ImageRef,
   email: 'jeroaitagm@gmail.com',
   github: 'JeroAita',
   linkedin: 'Jeronimo-Aita-b2625a1b8',
